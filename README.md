@@ -35,6 +35,8 @@ Software Developer passionate about systems programming and web technologies.
 - Learning: WebAssembly / Distributed Systems / Cybersecurity
 - Writing about Go & Rust on DEV Community
 
+[![@moseeh's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=moseeh&theme=0)](https://git-wrapped.com/2026/moseeh)
+
 ## Writing
 
 - I share technical insights on [DEV Community](https://dev.to/moseeh_52)
